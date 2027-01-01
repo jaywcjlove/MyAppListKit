@@ -1,6 +1,15 @@
 import MyAppListKit
 
 public enum MyAppListApps {
+    public static let appStorbit = MyAppList.AppData(
+        name: "Storbit",
+        appId: "com.wangchujiang.storbit",
+        appstoreId: "6850116642",
+        platform: .macOS,
+        website: "https://wangchujiang.com/storbit/",
+        desc: "storbit_des", descBundle: .module
+    )
+
     public static let appJumpro = MyAppList.AppData(
         name: "Jumpro",
         appId: "com.wangchujiang.jumpro",
@@ -200,6 +209,7 @@ public enum MyAppListApps {
     )
 
     public static let allApps: [MyAppList.AppData] = [
+        appStorbit,
         appJumpro,
         appZipora,
         appScap,
